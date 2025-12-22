@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: student-api
+
+  mongodb:
+    uri: mongodb://localhost:27017/studentdb
+  #mongodb:
+    #host: localhost
+    #port: 27017
+    #database: studentdb
+
+  cache:
+    type: redis
+    host: "localhost"
+    port: 6379
+    maxTotalConnections: 1
+    maxIdleConnections: 1
+    minIdleConnections: 1
+    connectTimeout: 100
+    redis:
+      time-to-live: P10M
+      #      auth: "******A5hw",
+      encoding: "UTF-8"
+  #      operationTimeoutInMillis: 300
